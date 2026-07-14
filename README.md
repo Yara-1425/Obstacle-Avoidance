@@ -22,6 +22,7 @@ I chose **YOLOv8** for this project due to its exceptional performance:
  Install the required dependencies:
    ```bash
   py -m pip install ultralytics opencv-python
+   ```
 
 ## OpenCV & Image Processing
 OpenCV is the backbone of Computer Vision. My interest in this field led me to develop a comprehensive **Image Processing Lab**, a web-based application covering fundamental image processing techniques.
