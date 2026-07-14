@@ -1,4 +1,4 @@
-# Real-Time Obstacle Avoidance System
+# Real-Time Object Detection for Obstacle Avoidance System
 
 A computer vision project designed to detect and avoid obstacles in real-time using **YOLOv8**, aimed at enhancing safety and enabling autonomous navigation.
 
@@ -22,3 +22,10 @@ I chose **YOLOv8** for this project due to its exceptional performance:
  Install the required dependencies:
    ```bash
   py -m pip install ultralytics opencv-python
+
+## OpenCV & Image Processing
+OpenCV is the backbone of Computer Vision. My interest in this field led me to develop a comprehensive **Image Processing Lab**, a web-based application covering fundamental image processing techniques.
+
+*   **Explore the Project:** [https://imageprocessingwebsite-7uaq7actkfjcdpgyxbzjuz.streamlit.app/]
+
+> **Note:** The website is hosted on a free tier service, so it might be "sleeping" if not accessed recently. If it doesn't load immediately, please click the **Blue Button** on the page to wake it up!
