@@ -14,7 +14,7 @@ I chose **YOLOv8** for this project due to its exceptional performance:
 ## Performance
 *   **Confidence Thresholding:** Configured to filter out low-confidence detections, ensuring high precision.
 
-## 📊 Output
+## Output
 <img width="1252" height="633" alt="cv_ex" src="https://github.com/user-attachments/assets/0d1cb272-5453-413c-8fea-530ff51b4702" />
 
 
