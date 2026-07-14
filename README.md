@@ -18,8 +18,8 @@ I chose **YOLOv8** for this project due to its exceptional performance:
 <img width="1252" height="633" alt="cv_ex" src="https://github.com/user-attachments/assets/0d1cb272-5453-413c-8fea-530ff51b4702" />
 
 
-## note
- Install the required dependencies:
+> **DON'T FORGET:**
+> Install the required dependencies:
    ```bash
   py -m pip install ultralytics opencv-python
    ```
